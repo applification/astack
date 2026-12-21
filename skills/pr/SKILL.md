@@ -24,4 +24,6 @@ Write a brief description: the problem and resulting behavior, consequential cho
 
 Use [show-me](../show-me/SKILL.md) and [explanation delivery](references/explanation-delivery.md) when a diagram clarifies ownership or behavior. Illustrations explain the design; observations establish proof. Attach useful captures or link approved retained evidence according to the project's policy. Keep raw run records out of source commits.
 
+When a reviewer needs to see a user journey, motion or timing, include a short recording of the running change. On GitHub, prefer a [PR video artifact](references/pr-video.md) when available and authorized. Otherwise use the project's approved evidence destination and report any gap.
+
 Confirm the posted description and links are readable and current. Report the PR, outcome, actual checks and material limits to the caller. astack does not itself grant merge, release or messaging authority.

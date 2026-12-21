@@ -68,6 +68,8 @@ Claude Code uses `/applification:astack`. The entry skill chooses a playbook fro
 | Add or repair product-driving tools | [app control](skills/astack/playbooks/app-control.md) |
 | Empty repo or first working milestone | [new project](skills/astack/playbooks/new-project.md) |
 
+When a user journey is easier to review on video, the [PR skill](skills/pr/SKILL.md) can publish a [GitHub PR artifact](skills/pr/references/pr-video.md) tied to the tested commit and link it from the PR.
+
 For a new product, describe the users, fixed choices, open decisions and smallest real milestone. Fixed choices are honoured; open choices are compared against product constraints; observable questions are settled by running things. New-project work is a playbook, separate from model setup.
 
 The main agent acts as chief of staff (CoS): it owns scope, delegates contributions, adjudicates findings and verifies the integrated result. Inherited roles can work directly; pinned targets use the actual host's dispatch capabilities. Briefs include absolute skill paths, project instructions, exact revision, scope, allowed actions, expected proof and return format. Retain each task handle and verify returned provider/model identities before accepting proof. Independent reviews need a fresh reviewer even when the model is the same. Plans record skipped steps with reasons. A read-only task ends with its answer; changed code follows the project's delivery policy.

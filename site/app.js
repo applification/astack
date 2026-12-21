@@ -21,7 +21,7 @@ const routes = {
   },
   pr: {
     number: '06', name: 'Review', title: 'Review the change against its intent.',
-    description: 'Inspect the full diff, trace affected consumers, assess the proof, and make authorized fixes on the same branch.',
+    description: 'Inspect the diff, trace affected consumers and make authorized fixes on the same branch. When a journey needs video, link a verified recording to the tested commit with a GitHub PR artifact.',
   },
   control: {
     number: '07', name: 'App control', title: 'Make the real product drivable.',
